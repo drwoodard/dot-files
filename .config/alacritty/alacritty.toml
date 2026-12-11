@@ -1,8 +1,8 @@
-import = [
+general.import = [
     "~/.config/alacritty/themes/themes/tokyo-night.toml"
 ]
 
-[shell]
+[terminal.shell]
 program = "/bin/zsh"
 args = ["-l"]
 
